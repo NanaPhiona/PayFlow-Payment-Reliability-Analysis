@@ -1,7 +1,0 @@
-Metric,Value
-Customers,10000
-Transactions,50000
-Successful transactions,45624
-Failed transactions,4376
-Failure rate,8.75%
-Failed transaction value,"431,185,000"

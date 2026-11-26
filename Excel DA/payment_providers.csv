@@ -1,7 +1,0 @@
-provider_id,provider_name,provider_type
-PRV001,SwiftPay,Mobile Money
-PRV002,ApexMoney,Mobile Money
-PRV003,FlowLink,Bank Transfer
-PRV004,MobiConnect,USSD
-PRV005,BankBridge,Bank Transfer
-PRV006,CardNet,Card
