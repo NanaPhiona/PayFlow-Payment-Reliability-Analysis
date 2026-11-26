@@ -1,0 +1,61 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Python test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and log files
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Temporary exports and backup files
+~$*
+*.bak
+
+# Database files and local database backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Large temporary data exports
+*.parquet.tmp
+*.csv.tmp
+
+# Power BI temporary/backup files
+*.pbix.autorecovery
+*.pbit.autorecovery
